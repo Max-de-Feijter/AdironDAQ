@@ -1,1 +1,2 @@
-# AdironDAQ
+# AdironDAQ: A "Dumb" Outdoor Data Logger!
+This readme will contain a lot more information once I actually start the project...
